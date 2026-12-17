@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "example-app",
+      "name": "Example app",
+      "packageName": "org.example.app",
+      "repositoryUrl": "https://github.com/example/example",
+      "shortDescription": "Example listing for configuring your own catalog.",
+      "description": "Replace this example with real application metadata before publishing.",
+      "developer": "Example developer",
+      "category": "Tools",
+      "featured": false,
+      "enabled": true
+    }
+  ]
+}
